@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.DS_Store
+*.local
+/local/
+/shared/
+
+# 나만 보는 시나리오. 앱에는 뜨고 깃에는 안 올라간다.
+/sample/private/
